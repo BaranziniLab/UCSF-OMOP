@@ -2,3 +2,67 @@ UCSFOMOPAgent
 Copyright 2026 Baranzini Lab, University of California, San Francisco
 
 Licensed under the Apache License, Version 2.0.
+
+UCSFOMOPAgent is the Baranzini Lab's own work, by Wanjun Gu and Gianmarco
+Bellucci. Its Python dependencies are installed from PyPI by uv at the
+versions uv.lock pins. The ones its code imports directly are listed below;
+every package keeps its own licence. None of them is included in this
+repository or in the .brxt bundle.
+Components
+
+This extension copies from, bundles, launches or depends on the components
+below, as each one's first line says. Each keeps its own copyright and licence.
+
+* keyring, version 25.7.0, installed as a dependency
+  https://github.com/jaraco/keyring
+  Copyright: no copyright line recorded
+  Licence: MIT
+  Credit: Kang Zhang and Jason R. Coombs
+  Python dependency: the operating system keyring the standalone command line keeps its credential profile in
+
+* FastMCP, version 4.0.10, installed as a dependency
+  https://github.com/PrefectHQ/fastmcp
+  Copyright: no copyright line recorded
+  Licence: Apache-2.0
+  Credit: Prefect
+  Python dependency: the MCP server framework the extension runs on
+
+* Pydantic, version 2.13.5, installed as a dependency
+  https://github.com/pydantic/pydantic
+  Copyright (c) 2017 to present Pydantic Services Inc. and individual contributors.
+  Licence: MIT
+  Credit: Pydantic Services Inc. and individual contributors
+  Python dependency: the schemas of the tools' arguments
+
+* MCP Python SDK, version 2.2.0, installed as a dependency
+  https://github.com/modelcontextprotocol/python-sdk
+  Copyright (c) 2024 Anthropic, PBC
+  Licence: MIT
+  Credit: Anthropic, PBC
+  Python dependency: the MCP types (mcp.types) the tools return and annotate; FastMCP installs it
+
+* pymssql, version 2.4.2, installed as a dependency
+  https://github.com/pymssql/pymssql
+  Copyright: no copyright line recorded
+  Licence: LGPL-2.1-or-later
+  Credit: Joon-cheol Park, Damien Churchill and Mikhail Terekhov
+  Python dependency: the Microsoft SQL Server client the queries run through
+
+* filelock, version 3.32.7, installed as a dependency
+  https://github.com/tox-dev/py-filelock
+  Copyright (c) 2025 Bernát Gábor and contributors
+  Licence: MIT
+  Credit: Bernát Gábor and contributors
+  Python dependency: the file locks of the query jobs
+
+* sqlglot, version 28.10.1, installed as a dependency
+  https://github.com/tobymao/sqlglot
+  Copyright (c) 2025 Toby Mao
+  Licence: MIT
+  Credit: Toby Mao
+  Python dependency: the SQL parser the read-only query check uses
+
+Sources, data and services, and the people behind them: the "Provenance and
+credits" section of README.md.
+
+Curated and organized by Wanjun Gu, Baranzini Lab, UCSF.
