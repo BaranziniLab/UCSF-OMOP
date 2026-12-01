@@ -2,7 +2,7 @@
   "name": "ucsfomopagent",
   "display_name": "UCSFOMOPAgent",
   "description": "Read-only MCP access to the UCSF OMOP de-identified EHR database, with OMOP/T-SQL context injection and concept/schema/lab-finder tools for fast, robust clinical data retrieval.",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "entry_point": "ucsfomopagent",
   "repository": "https://github.com/BaranziniLab/UCSFOMOPAgent",
   "tools_count": 11,
@@ -63,5 +63,10 @@
       "name": "omop-phenotype-query",
       "description": "Resolve OMOP concepts and construct clinical phenotype queries."
     }
-  ]
+  ],
+  "credits": {
+    "origin": "in-house",
+    "line": "Made by the Baranzini Lab (Wanjun Gu, UCSF).",
+    "curated_by": "Curated and organized by Wanjun Gu, Baranzini Lab, UCSF."
+  }
 }
