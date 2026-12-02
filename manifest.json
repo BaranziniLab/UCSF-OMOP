@@ -2,9 +2,9 @@
   "name": "ucsfomopagent",
   "display_name": "UCSFOMOPAgent",
   "description": "Read-only MCP access to the UCSF OMOP de-identified EHR database, with OMOP/T-SQL context injection and concept/schema/lab-finder tools for fast, robust clinical data retrieval.",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "entry_point": "ucsfomopagent",
-  "repository": "https://github.com/BaranziniLab/UCSFOMOPAgent",
+  "repository": "https://github.com/BaranziniLab/biorouter-ucsf-omop",
   "tools_count": 11,
   "env_vars": [
     {
