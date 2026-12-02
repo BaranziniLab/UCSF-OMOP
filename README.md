@@ -1,12 +1,14 @@
-# UCSFOMOPAgent
+# UCSF OMOP
 
-Current version: **0.4.1**. Small queries stay on MCP; long queries and full
+A Biorouter extension for the UCSF OMOP de-identified clinical database.
+
+Current version: **0.4.2**. Small queries stay on MCP; long queries and full
 exports run as monitored local jobs without tying up an MCP request.
 
 ## Install in BioRouter
 
-1. Download **[ucsfomopagent.brxt](https://github.com/BaranziniLab/UCSFOMOPAgent/releases/latest/download/ucsfomopagent.brxt)**
-   from [Releases](https://github.com/BaranziniLab/UCSFOMOPAgent/releases/latest).
+1. Download **[ucsfomopagent.brxt](https://github.com/BaranziniLab/biorouter-ucsf-omop/releases/latest/download/ucsfomopagent.brxt)**
+   from [Releases](https://github.com/BaranziniLab/biorouter-ucsf-omop/releases/latest).
    The same current bundle is committed under [extensions/](extensions/).
 2. In BioRouter, open **Extensions → Add extension**, select the BRXT and install.
    BioRouter creates the Python environment; `uv` and Python 3.11+ are required.
@@ -106,14 +108,14 @@ job connections and do not inherit preview caps. Failed connections are discarde
 - **Concept & lab resolution**: built-in vocabulary search and a lab finder so
   the model stops guessing concept_ids.
 - **Schema introspection**: live, drift-resistant.
-- **Pre-configured**: server/database baked in — just provide credentials.
+- **Pre-configured**: server/database baked in; just provide credentials.
 
 ## Installation
 
 ### From GitHub (using uvx)
 
 ```bash
-uvx --from git+https://github.com/BaranziniLab/UCSFOMOPAgent ucsfomopagent
+uvx --from git+https://github.com/BaranziniLab/biorouter-ucsf-omop ucsfomopagent
 ```
 
 
